@@ -68,7 +68,7 @@ end
 
 local Window = Rayfield:CreateWindow({
     Name = "Lost Hub MM2 | TG/@LostHubScript",
-    LoadingTitle = "Lost Hub v7.0",
+    LoadingTitle = "Lost Hub NEW",
     LoadingSubtitle = "Combat Edition",
     Theme = "DarkRed", -- Красный боевой стиль
     ConfigurationSaving = { Enabled = false }
